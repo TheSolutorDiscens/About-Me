@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:172554,100:2563eb&height=200&section=header&text=UJJAWAL%20DEEP%20MAURYA&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Building.%20Learning.%20Creating.&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16a34a,50:172554,100:2563eb&height=200&section=header&text=UJJAWAL%20DEEP%20MAURYA&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Building.%20Learning.%20Creating.&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
 
 ### `Developer` · `Problem Solver` · `Technology Enthusiast`
 
